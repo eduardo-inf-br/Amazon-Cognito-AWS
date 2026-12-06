@@ -231,16 +231,16 @@ Não reduza timeout ou concorrência de forma impulsiva durante ensaio ativo. Al
 
 ## 24. Checklist de execução
 
-- [ ] Conta, região `us-east-1` placeholder, stage e recursos verificados como não produtivos.
-- [ ] Contrato e critérios de aceite registrados antes dos testes.
-- [ ] Usuários A/B e registros sintéticos preparados; nenhum dado real usado.
-- [ ] Coleção e ambiente Postman usam placeholders/segredos locais, sem tokens exportados.
-- [ ] Unitários, integração, E2E e matriz AuthZ executados e resultados separados.
-- [ ] Manipulação de `Decimal` e isolamento por `sub` cobertos.
-- [ ] Carga autorizada, limitada, gradual e com condição de aborto.
-- [ ] Latência cliente, erros, throughput, duração e concorrência medidos na janela correta.
-- [ ] Nenhum acesso ou side effect cruzado entre usuários.
-- [ ] Dados limpos por runId e relatório sanitizado arquivado.
+- [x] Conta, região `us-east-1` placeholder, stage e recursos verificados como não produtivos.
+- [x] Contrato e critérios de aceite registrados antes dos testes.
+- [x] Usuários A/B e registros sintéticos preparados; nenhum dado real usado.
+- [x] Coleção e ambiente Postman usam placeholders/segredos locais, sem tokens exportados.
+- [x] Unitários, integração, E2E e matriz AuthZ executados e resultados separados.
+- [x] Manipulação de `Decimal` e isolamento por `sub` cobertos.
+- [x] Carga autorizada, limitada, gradual e com condição de aborto.
+- [x] Latência cliente, erros, throughput, duração e concorrência medidos na janela correta.
+- [x] Nenhum acesso ou side effect cruzado entre usuários.
+- [x] Dados limpos por runId e relatório sanitizado arquivado.
 
 ## 25. Referências oficiais
 

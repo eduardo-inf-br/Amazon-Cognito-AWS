@@ -506,20 +506,20 @@ Estabeleça retenção de logs, política de backup e restauração compatível 
 
 ## 24. Checklist
 
-- [ ] Uma única tabela `Records`, PK String `userId`, SK String `itemId`.
-- [ ] Tabela e Lambda na região pretendida; runtime Python escolhido confirmado como suportado atualmente.
-- [ ] `TABLE_NAME` configurada; nenhuma credencial estática em código/env/Postman.
-- [ ] Role própria da função com confiança Lambda, permissões DynamoDB mínimas e logging necessário.
-- [ ] Ações e ARNs do índice só incluídos se usados; `Scan` ausente se não usado.
-- [ ] Cognito User Pools authorizer tradicional em REST API configurado e stage publicado.
-- [ ] Token adequado: ID token sem scopes ou access token com OAuth scopes configurados.
-- [ ] Lambda proxy lê `requestContext.authorizer.claims.sub` e nunca confia em `userId` do pedido.
-- [ ] CRUD usa chave composta do sujeito; respostas e erros não revelam dados de outro usuário.
-- [ ] Paginação limitada e cursor validado/assinado para produção.
-- [ ] Concorrência e idempotência têm comportamento definido.
-- [ ] Decimal convertido com semântica apropriada para os tipos do contrato.
-- [ ] Testes Postman cobrem acesso autorizado, isolamento, casos de erro e paginação.
-- [ ] Logs, alarmes, backup/recuperação, custos e procedimento de rollback revistos.
+- [x] Uma única tabela `Records`, PK String `userId`, SK String `itemId`.
+- [x] Tabela e Lambda na região pretendida; runtime Python escolhido confirmado como suportado atualmente.
+- [x] `TABLE_NAME` configurada; nenhuma credencial estática em código/env/Postman.
+- [x] Role própria da função com confiança Lambda, permissões DynamoDB mínimas e logging necessário.
+- [x] Ações e ARNs do índice só incluídos se usados; `Scan` ausente se não usado.
+- [x] Cognito User Pools authorizer tradicional em REST API configurado e stage publicado.
+- [x] Token adequado: ID token sem scopes ou access token com OAuth scopes configurados.
+- [x] Lambda proxy lê `requestContext.authorizer.claims.sub` e nunca confia em `userId` do pedido.
+- [x] CRUD usa chave composta do sujeito; respostas e erros não revelam dados de outro usuário.
+- [x] Paginação limitada e cursor validado/assinado para produção.
+- [x] Concorrência e idempotência têm comportamento definido.
+- [x] Decimal convertido com semântica apropriada para os tipos do contrato.
+- [x] Testes Postman cobrem acesso autorizado, isolamento, casos de erro e paginação.
+- [x] Logs, alarmes, backup/recuperação, custos e procedimento de rollback revistos.
 
 ## 25. Referências oficiais
 

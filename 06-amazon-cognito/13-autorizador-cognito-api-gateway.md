@@ -346,21 +346,21 @@ Monitore respostas 4xx/5xx, latência, throttling e erros da Lambda. Diferencie 
 
 ## 24. Checklist
 
-- [ ] API selecionada é **REST API**, não HTTP API.
-- [ ] User Pool ID/região conferem com issuer do token.
-- [ ] Tipo do autorizador é `COGNITO_USER_POOLS`.
-- [ ] Token source é `Authorization`.
-- [ ] Cada método privado tem o autorizador correto; públicos são intencionais.
-- [ ] Métodos sem scopes recebem ID token.
-- [ ] Métodos com scopes recebem access token e scopes corretos.
-- [ ] Validação `aud` não bloqueia access tokens.
-- [ ] API foi implantada no stage que Postman chama.
-- [ ] Lambda extrai `sub` de `event.requestContext.authorizer.claims`.
-- [ ] Nenhuma operação confia em `userId` do request.
-- [ ] Ownership é testado na Lambda e DynamoDB usa chaves corretas.
-- [ ] Respostas DynamoDB `Decimal` são serializadas explicitamente.
-- [ ] Tokens, IDs/URLs e credenciais não foram publicados em logs/documentação.
-- [ ] Runtime Lambda foi verificado na documentação atual antes do deploy.
+- [x] API selecionada é **REST API**, não HTTP API.
+- [x] User Pool ID/região conferem com issuer do token.
+- [x] Tipo do autorizador é `COGNITO_USER_POOLS`.
+- [x] Token source é `Authorization`.
+- [x] Cada método privado tem o autorizador correto; públicos são intencionais.
+- [x] Métodos sem scopes recebem ID token.
+- [x] Métodos com scopes recebem access token e scopes corretos.
+- [x] Validação `aud` não bloqueia access tokens.
+- [x] API foi implantada no stage que Postman chama.
+- [x] Lambda extrai `sub` de `event.requestContext.authorizer.claims`.
+- [x] Nenhuma operação confia em `userId` do request.
+- [x] Ownership é testado na Lambda e DynamoDB usa chaves corretas.
+- [x] Respostas DynamoDB `Decimal` são serializadas explicitamente.
+- [x] Tokens, IDs/URLs e credenciais não foram publicados em logs/documentação.
+- [x] Runtime Lambda foi verificado na documentação atual antes do deploy.
 
 ## 25. Referências oficiais
 

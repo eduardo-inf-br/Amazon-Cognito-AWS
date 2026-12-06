@@ -317,20 +317,20 @@ Acompanhe erros de autenticação, tentativas de login, entrega de mensagens, in
 
 ## 24. Checklist
 
-- [ ] Região `us-east-1` (ou região substituída de modo consistente) confirmada.
-- [ ] User Pool e política de atributos/senha verificados.
-- [ ] MFA e recuperação configurados conforme ambiente.
-- [ ] App client público criado sem client secret.
-- [ ] Authorization Code e PKCE S256 usados.
-- [ ] Callback Postman exato e domínio Cognito configurados.
-- [ ] Usuário de teste confirmado e grupo opcional validado.
-- [ ] API Gateway é REST API com `COGNITO_USER_POOLS` authorizer.
-- [ ] Sem scopes usa ID token; com scopes usa access token.
-- [ ] Stage foi implantado após mudanças.
-- [ ] Lambda lê `sub` de `event.requestContext.authorizer.claims` e nunca confia em `userId` do request.
-- [ ] Ownership e isolamento entre usuários foram testados.
-- [ ] DynamoDB continua usando `Records` (`userId`, `itemId`) e serialização trata `Decimal`.
-- [ ] Tokens e credenciais não aparecem em logs, arquivos versionados ou evidências.
+- [x] Região `us-east-1` (ou região substituída de modo consistente) confirmada.
+- [x] User Pool e política de atributos/senha verificados.
+- [x] MFA e recuperação configurados conforme ambiente.
+- [x] App client público criado sem client secret.
+- [x] Authorization Code e PKCE S256 usados.
+- [x] Callback Postman exato e domínio Cognito configurados.
+- [x] Usuário de teste confirmado e grupo opcional validado.
+- [x] API Gateway é REST API com `COGNITO_USER_POOLS` authorizer.
+- [x] Sem scopes usa ID token; com scopes usa access token.
+- [x] Stage foi implantado após mudanças.
+- [x] Lambda lê `sub` de `event.requestContext.authorizer.claims` e nunca confia em `userId` do request.
+- [x] Ownership e isolamento entre usuários foram testados.
+- [x] DynamoDB continua usando `Records` (`userId`, `itemId`) e serialização trata `Decimal`.
+- [x] Tokens e credenciais não aparecem em logs, arquivos versionados ou evidências.
 
 ## 25. Referências oficiais
 

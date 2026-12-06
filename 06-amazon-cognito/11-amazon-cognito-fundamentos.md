@@ -412,21 +412,21 @@ Procedimentos operacionais devem cobrir convite/registro, confirmação, recuper
 
 ## 24. Checklist
 
-- [ ] User Pool e API estão na região e ambiente corretos.
-- [ ] Política de cadastro, confirmação, MFA e recuperação foi deliberada.
-- [ ] App client público não tem segredo; app client confidencial protege seu segredo.
-- [ ] Fluxo OAuth/OIDC mínimo está habilitado; callback HTTPS corresponde exatamente.
-- [ ] API REST usa `COGNITO_USER_POOLS`, e não a configuração de HTTP API JWT authorizer.
-- [ ] Sem scopes: método usa ID token; com scopes: usa access token com scope exigido.
-- [ ] Métodos foram implantados no stage correto.
-- [ ] Lambda lê `event.requestContext.authorizer.claims.sub`.
-- [ ] `userId` vem exclusivamente de `sub` validado e nunca do request.
-- [ ] Todas as operações restringem acesso a `userId` e `itemId`.
-- [ ] Role Lambda segue privilégio mínimo; cliente não recebe credenciais AWS.
-- [ ] Decimal do DynamoDB é convertido com decisão explícita de precisão.
-- [ ] Testes com dois usuários confirmam isolamento e respostas não reveladoras.
-- [ ] Logs e coleções Postman não contêm tokens ou segredos.
-- [ ] Runtimes Lambda suportados foram verificados antes de implantar Python 3.12.
+- [x] User Pool e API estão na região e ambiente corretos.
+- [x] Política de cadastro, confirmação, MFA e recuperação foi deliberada.
+- [x] App client público não tem segredo; app client confidencial protege seu segredo.
+- [x] Fluxo OAuth/OIDC mínimo está habilitado; callback HTTPS corresponde exatamente.
+- [x] API REST usa `COGNITO_USER_POOLS`, e não a configuração de HTTP API JWT authorizer.
+- [x] Sem scopes: método usa ID token; com scopes: usa access token com scope exigido.
+- [x] Métodos foram implantados no stage correto.
+- [x] Lambda lê `event.requestContext.authorizer.claims.sub`.
+- [x] `userId` vem exclusivamente de `sub` validado e nunca do request.
+- [x] Todas as operações restringem acesso a `userId` e `itemId`.
+- [x] Role Lambda segue privilégio mínimo; cliente não recebe credenciais AWS.
+- [x] Decimal do DynamoDB é convertido com decisão explícita de precisão.
+- [x] Testes com dois usuários confirmam isolamento e respostas não reveladoras.
+- [x] Logs e coleções Postman não contêm tokens ou segredos.
+- [x] Runtimes Lambda suportados foram verificados antes de implantar Python 3.12.
 
 ## 25. Referências oficiais
 

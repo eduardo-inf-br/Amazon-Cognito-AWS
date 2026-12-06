@@ -110,7 +110,7 @@ Testes unitários simulados não validam token Cognito, authorizer ou integraç�
 - [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
 - [Postman Learning Center](https://learning.postman.com/)
 
-> Os valores com `<...>` são placeholders. Recursos AWS podem gerar cobrança. Remova os recursos de laboratório seguindo o capítulo 21.
+> Valores com `<...>` são placeholders. Recursos AWS podem gerar cobrança. Remova os recursos de laboratório seguindo o capítulo 21.
 
 ------------------------------------------------------------------------
 

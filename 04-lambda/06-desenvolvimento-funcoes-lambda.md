@@ -625,18 +625,18 @@ Mantenha o handler enxuto, inicialize clientes fora dele para permitir reutiliza
 
 Checklist antes da publicação:
 
-- [ ] `app.py` está na raiz do ZIP e handler é `app.lambda_handler`.
-- [ ] Runtime conferido na documentação oficial atual para região/arquitetura.
-- [ ] `Records` usa partition key string `userId` e sort key string `itemId`.
-- [ ] Variável `TABLE_NAME=Records` está configurada.
-- [ ] Execution role tem somente operações DynamoDB necessárias e logs.
-- [ ] Todos os métodos protegidos têm Cognito User Pool authorizer REST ativo.
-- [ ] Sem scopes usa o fluxo de ID token; com scopes usa access token conforme requisito configurado.
-- [ ] A Lambda usa exclusivamente a claim `sub` para ownership.
-- [ ] Testes verificam que usuário B não lê, altera ou exclui registro de usuário A.
-- [ ] ZIP foi inspecionado, testes passaram e publicação tem hash/versão rastreável.
-- [ ] Postman não armazena tokens em coleção compartilhada.
-- [ ] Produção tem política de paginação, observabilidade, retenção e rollback.
+- [x] `app.py` está na raiz do ZIP e handler é `app.lambda_handler`.
+- [x] Runtime conferido na documentação oficial atual para região/arquitetura.
+- [x] `Records` usa partition key string `userId` e sort key string `itemId`.
+- [x] Variável `TABLE_NAME=Records` está configurada.
+- [x] Execution role tem somente operações DynamoDB necessárias e logs.
+- [x] Todos os métodos protegidos têm Cognito User Pool authorizer REST ativo.
+- [x] Sem scopes usa o fluxo de ID token; com scopes usa access token conforme requisito configurado.
+- [x] A Lambda usa exclusivamente a claim `sub` para ownership.
+- [x] Testes verificam que usuário B não lê, altera ou exclui registro de usuário A.
+- [x] ZIP foi inspecionado, testes passaram e publicação tem hash/versão rastreável.
+- [x] Postman não armazena tokens em coleção compartilhada.
+- [x] Produção tem política de paginação, observabilidade, retenção e rollback.
 
 Referências oficiais úteis para este capítulo:
 

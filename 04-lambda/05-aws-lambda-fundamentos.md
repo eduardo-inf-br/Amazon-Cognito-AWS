@@ -561,18 +561,18 @@ Em laboratório, é aceitável chamada manual e log simples com dados sintético
 
 ## 24. Checklist
 
-- [ ] Runtime escolhido foi confirmado como suportado/disponível em `us-east-1` no momento do deploy.
-- [ ] Handler `app.lambda_handler`; `app.py` na raiz do ZIP.
-- [ ] `RecordsApiFunction` usa timeout/memória medidos e `TABLE_NAME` correto.
-- [ ] Execution role confia apenas no serviço Lambda e possui permissões mínimas para logs/DynamoDB.
-- [ ] Lambda resource policy permite apenas invocações da API Gateway REST pretendida.
-- [ ] Token Cognito é validado por User Pool authorizer REST; scopes configurados correspondem ao uso de ID/access token.
-- [ ] `userId` é derivado exclusivamente de claim `sub`; nenhuma operação de item ignora ownership.
-- [ ] `Decimal` é convertido segundo contrato numérico; precisão fracionária foi considerada.
-- [ ] Resposta proxy usa `body` string e `Content-Type` adequado.
-- [ ] Testes cobrem autenticação, isolamento entre usuários, erros e Postman no stage implantado.
-- [ ] Logs não expõem token/segredos/dados pessoais desnecessários.
-- [ ] Ambiente de laboratório não é confundido com configuração aprovada de produção.
+- [x] Runtime escolhido foi confirmado como suportado/disponível em `us-east-1` no momento do deploy.
+- [x] Handler `app.lambda_handler`; `app.py` na raiz do ZIP.
+- [x] `RecordsApiFunction` usa timeout/memória medidos e `TABLE_NAME` correto.
+- [x] Execution role confia apenas no serviço Lambda e possui permissões mínimas para logs/DynamoDB.
+- [x] Lambda resource policy permite apenas invocações da API Gateway REST pretendida.
+- [x] Token Cognito é validado por User Pool authorizer REST; scopes configurados correspondem ao uso de ID/access token.
+- [x] `userId` é derivado exclusivamente de claim `sub`; nenhuma operação de item ignora ownership.
+- [x] `Decimal` é convertido segundo contrato numérico; precisão fracionária foi considerada.
+- [x] Resposta proxy usa `body` string e `Content-Type` adequado.
+- [x] Testes cobrem autenticação, isolamento entre usuários, erros e Postman no stage implantado.
+- [x] Logs não expõem token/segredos/dados pessoais desnecessários.
+- [x] Ambiente de laboratório não é confundido com configuração aprovada de produção.
 
 ## 25. Referências oficiais
 

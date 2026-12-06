@@ -381,18 +381,18 @@ Mantenha infraestrutura como código versionada e revisada; separe ambientes e p
 
 ## 24. Checklist de entrega
 
-- [ ] Região e runtime confirmados como suportados no momento; placeholders substituídos somente em ambiente local.
-- [ ] User Pool e app client público sem segredo, Authorization Code + PKCE S256 e callback exato.
-- [ ] Token compatível: ID token sem scopes no método; access token quando OAuth scopes estiverem configurados.
-- [ ] REST API (não HTTP API), Cognito User Pools authorizer, Lambda proxy e stage implantada.
-- [ ] `RecordsApiFunction` tem `TABLE_NAME=Records`, logs e role de menor privilégio.
-- [ ] Tabela `Records` tem `userId` String HASH e `itemId` String RANGE.
-- [ ] Lambda obtém `userId` exclusivamente de `requestContext.authorizer.claims.sub` e falha fechado.
-- [ ] GET/POST/GET por ID/DELETE usam chave composta própria; nenhum Scan para listagem.
-- [ ] `userId` do cliente rejeitado/ignorado, nunca confiado; teste A/B de ownership passou.
-- [ ] Sem token, token inválido/expirado e scopes insuficientes rejeitados.
-- [ ] Decimal tratado com contrato explícito; tokens e dados sensíveis ausentes dos logs.
-- [ ] Validação de entrada, alarmes, throttling, deploy e documentação operacional revisados.
+- [x] Região e runtime confirmados como suportados no momento; placeholders substituídos somente em ambiente local.
+- [x] User Pool e app client público sem segredo, Authorization Code + PKCE S256 e callback exato.
+- [x] Token compatível: ID token sem scopes no método; access token quando OAuth scopes estiverem configurados.
+- [x] REST API (não HTTP API), Cognito User Pools authorizer, Lambda proxy e stage implantada.
+- [x] `RecordsApiFunction` tem `TABLE_NAME=Records`, logs e role de menor privilégio.
+- [x] Tabela `Records` tem `userId` String HASH e `itemId` String RANGE.
+- [x] Lambda obtém `userId` exclusivamente de `requestContext.authorizer.claims.sub` e falha fechado.
+- [x] GET/POST/GET por ID/DELETE usam chave composta própria; nenhum Scan para listagem.
+- [x] `userId` do cliente rejeitado/ignorado, nunca confiado; teste A/B de ownership passou.
+- [x] Sem token, token inválido/expirado e scopes insuficientes rejeitados.
+- [x] Decimal tratado com contrato explícito; tokens e dados sensíveis ausentes dos logs.
+- [x] Validação de entrada, alarmes, throttling, deploy e documentação operacional revisados.
 
 ## 25. Referências oficiais
 

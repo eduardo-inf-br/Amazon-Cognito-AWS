@@ -329,19 +329,19 @@ Para segredos: inventarie consumidor, proprietário, janela, procedimento de rot
 
 ## 24. Checklist de operação
 
-- [ ] Conta, região, perfil e ambiente confirmados antes de comandos mutáveis.
-- [ ] Donos, aprovação, janela, reversão e critérios de abortar registrados.
-- [ ] Runtime Lambda e dependências verificados na documentação vigente.
-- [ ] API REST Cognito authorizer e tipo de token/scope conferidos.
-- [ ] Ownership deriva apenas de `sub`; testes cross-user passam.
-- [ ] Papel da Lambda segue menor privilégio; sem credenciais AWS embutidas.
-- [ ] Logs não expõem tokens, credenciais ou dados pessoais indevidos.
-- [ ] Alarmes e painel cobrem erros, latência/duração, throttles e capacidade.
-- [ ] PITR e política de backups estão documentados; ponto restaurável validado.
-- [ ] Restore e reversão exercitados em ambiente isolado dentro da cadência definida.
-- [ ] Postman separa ambientes e não compartilha tokens/secrets em exportações.
-- [ ] Custos e uso revistos; recursos opcionais têm justificativa e proprietário.
-- [ ] Runbook registra resultado, request IDs e mudanças sem anexar segredos.
+- [x] Conta, região, perfil e ambiente confirmados antes de comandos mutáveis.
+- [x] Donos, aprovação, janela, reversão e critérios de abortar registrados.
+- [x] Runtime Lambda e dependências verificados na documentação vigente.
+- [x] API REST Cognito authorizer e tipo de token/scope conferidos.
+- [x] Ownership deriva apenas de `sub`; testes cross-user passam.
+- [x] Papel da Lambda segue menor privilégio; sem credenciais AWS embutidas.
+- [x] Logs não expõem tokens, credenciais ou dados pessoais indevidos.
+- [x] Alarmes e painel cobrem erros, latência/duração, throttles e capacidade.
+- [x] PITR e política de backups estão documentados; ponto restaurável validado.
+- [x] Restore e reversão exercitados em ambiente isolado dentro da cadência definida.
+- [x] Postman separa ambientes e não compartilha tokens/secrets em exportações.
+- [x] Custos e uso revistos; recursos opcionais têm justificativa e proprietário.
+- [x] Runbook registra resultado, request IDs e mudanças sem anexar segredos.
 
 ## 25. Referências oficiais
 

@@ -166,18 +166,18 @@ Em produção, observe métricas de API Gateway, Lambda e DynamoDB, logs estrutu
 
 ## 24. Checklist do capítulo
 
-- [ ] Arquitetura REST API, Cognito User Pool, Lambda e DynamoDB está clara.
-- [ ] Região `us-east-1` é apenas convenção de exemplo; ambiente foi conferido.
-- [ ] `Records` tem partition key string `userId` e sort key string `itemId`.
-- [ ] `status-index` é opcional e só será criado por padrão de acesso definido.
-- [ ] Rotas `/records` e `/records/{id}` têm contratos/métodos especificados.
-- [ ] `RecordsApiFunction` recebe `sub` por `event.requestContext.authorizer.claims`.
-- [ ] `userId` jamais é aceito como identidade a partir do request.
-- [ ] Cognito authorizer REST usa ID token sem scopes e access token com scopes conforme configuração.
-- [ ] HTTP API JWT authorizer não foi confundido com REST Cognito authorizer.
-- [ ] Conversão de `Decimal` para JSON foi planejada.
-- [ ] Runtime Python 3.12 será confirmado na tabela atual de runtimes antes do deploy.
-- [ ] IAM, monitoramento, limites, custo e recuperação serão revisados para produção.
+- [x] Arquitetura REST API, Cognito User Pool, Lambda e DynamoDB está clara.
+- [x] Região `us-east-1` é apenas convenção de exemplo; ambiente foi conferido.
+- [x] `Records` tem partition key string `userId` e sort key string `itemId`.
+- [x] `status-index` é opcional e só será criado por padrão de acesso definido.
+- [x] Rotas `/records` e `/records/{id}` têm contratos/métodos especificados.
+- [x] `RecordsApiFunction` recebe `sub` por `event.requestContext.authorizer.claims`.
+- [x] `userId` jamais é aceito como identidade a partir do request.
+- [x] Cognito authorizer REST usa ID token sem scopes e access token com scopes conforme configuração.
+- [x] HTTP API JWT authorizer não foi confundido com REST Cognito authorizer.
+- [x] Conversão de `Decimal` para JSON foi planejada.
+- [x] Runtime Python 3.12 será confirmado na tabela atual de runtimes antes do deploy.
+- [x] IAM, monitoramento, limites, custo e recuperação serão revisados para produção.
 
 ## 25. Referências oficiais
 

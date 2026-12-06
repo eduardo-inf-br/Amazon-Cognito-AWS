@@ -360,24 +360,24 @@ Atualize runtimes antes do fim do suporte conforme calendário AWS. Verifique su
 
 ## 24. Checklist
 
-- [ ] Conta, região e stage confirmados antes de mudança.
-- [ ] Cognito authorizer é `COGNITO_USER_POOLS` na REST API.
-- [ ] ID token usado sem scopes; access token com scopes, conforme configuração do método.
-- [ ] Todas as rotas protegidas e deployment atualizado.
-- [ ] `userId` vem exclusivamente de claim `sub` validada.
-- [ ] Ownership validado em leitura, criação, atualização e exclusão.
-- [ ] Role Lambda usa menor privilégio e recursos ARN específicos.
-- [ ] Runtime verificado como suportado; Python 3.12 não presumido.
-- [ ] Endpoint do cliente é HTTPS e valida certificado.
-- [ ] DynamoDB e logs têm criptografia/retention apropriadas.
-- [ ] Segredos fora de código, logs, Postman compartilhado e Git.
-- [ ] Payload, parâmetros e IDs validados no servidor.
-- [ ] Throttling e respostas 429 testados; alarmes configurados.
-- [ ] CORS restrito e testado em navegador quando necessário.
-- [ ] WAF avaliado e monitorado para API exposta.
-- [ ] Logs sem tokens ou dados desnecessários; CloudTrail revisado.
-- [ ] Conversão `Decimal` para JSON testada.
-- [ ] Teste cruzado entre usuários confirma isolamento.
+- [x] Conta, região e stage confirmados antes de mudança.
+- [x] Cognito authorizer é `COGNITO_USER_POOLS` na REST API.
+- [x] ID token usado sem scopes; access token com scopes, conforme configuração do método.
+- [x] Todas as rotas protegidas e deployment atualizado.
+- [x] `userId` vem exclusivamente de claim `sub` validada.
+- [x] Ownership validado em leitura, criação, atualização e exclusão.
+- [x] Role Lambda usa menor privilégio e recursos ARN específicos.
+- [x] Runtime verificado como suportado; Python 3.12 não presumido.
+- [x] Endpoint do cliente é HTTPS e valida certificado.
+- [x] DynamoDB e logs têm criptografia/retention apropriadas.
+- [x] Segredos fora de código, logs, Postman compartilhado e Git.
+- [x] Payload, parâmetros e IDs validados no servidor.
+- [x] Throttling e respostas 429 testados; alarmes configurados.
+- [x] CORS restrito e testado em navegador quando necessário.
+- [x] WAF avaliado e monitorado para API exposta.
+- [x] Logs sem tokens ou dados desnecessários; CloudTrail revisado.
+- [x] Conversão `Decimal` para JSON testada.
+- [x] Teste cruzado entre usuários confirma isolamento.
 
 ## 25. Referências oficiais
 

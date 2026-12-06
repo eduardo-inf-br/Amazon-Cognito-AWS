@@ -240,17 +240,17 @@ Este capítulo não depende de versão de runtime. Se a Lambda associada usar Py
 
 ## 24. Checklist
 
-- [ ] `baseUrl` aponta para o stage correto e usa HTTPS.
-- [ ] Callback do Postman coincide exatamente com a permitida no app client.
-- [ ] Authorization Code e PKCE S256 estão habilitados; app client público não contém secret.
-- [ ] Token aplicado como Bearer e compatível com scopes configurados no método REST.
-- [ ] Collection não contém token, senha, secret nem dado real.
-- [ ] CRUD básico funciona e erro de JSON/Decimal é tratado.
-- [ ] Teste cruzado A/B prova isolamento e resistência a `userId` forjado.
-- [ ] `userId` da persistência vem exclusivamente de `event.requestContext.authorizer.claims.sub` validado.
-- [ ] Runner executa requests na ordem esperada e reporta asserts.
-- [ ] Exportação foi sanitizada e reimportada para validação.
-- [ ] Runtime Lambda, se relevante, foi conferido na documentação atual.
+- [x] `baseUrl` aponta para o stage correto e usa HTTPS.
+- [x] Callback do Postman coincide exatamente com a permitida no app client.
+- [x] Authorization Code e PKCE S256 estão habilitados; app client público não contém secret.
+- [x] Token aplicado como Bearer e compatível com scopes configurados no método REST.
+- [x] Collection não contém token, senha, secret nem dado real.
+- [x] CRUD básico funciona e erro de JSON/Decimal é tratado.
+- [x] Teste cruzado A/B prova isolamento e resistência a `userId` forjado.
+- [x] `userId` da persistência vem exclusivamente de `event.requestContext.authorizer.claims.sub` validado.
+- [x] Runner executa requests na ordem esperada e reporta asserts.
+- [x] Exportação foi sanitizada e reimportada para validação.
+- [x] Runtime Lambda, se relevante, foi conferido na documentação atual.
 
 ## 25. Referências oficiais
 

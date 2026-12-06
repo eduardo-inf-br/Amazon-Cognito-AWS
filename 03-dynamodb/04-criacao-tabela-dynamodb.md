@@ -348,17 +348,17 @@ Antes de excluir tabela de laboratório, confirme conta e região e preserve dad
 
 ## 24. Checklist
 
-- [ ] Conta, perfil e região conferidos.
-- [ ] `Records` está `ACTIVE` com PK `userId` String e SK `itemId` String.
-- [ ] Billing mode `PAY_PER_REQUEST` e criptografia habilitada.
-- [ ] GSI `status-index` ativo somente se necessário.
-- [ ] TTL opcional configurado como `expiresAt` numérico em epoch segundos.
-- [ ] Inserção, leitura, query e exclusão testadas em laboratório.
-- [ ] Role Lambda limitada a tabela/índice necessários.
-- [ ] Ownership sempre derivado da claim validada `sub`.
-- [ ] Isolamento testado com dois usuários.
-- [ ] Serialização de `Decimal` coberta por teste.
-- [ ] Postman usa placeholders e token protegido.
+- [x] Conta, perfil e região conferidos.
+- [x] `Records` está `ACTIVE` com PK `userId` String e SK `itemId` String.
+- [x] Billing mode `PAY_PER_REQUEST` e criptografia habilitada.
+- [x] GSI `status-index` ativo somente se necessário.
+- [x] TTL opcional configurado como `expiresAt` numérico em epoch segundos.
+- [x] Inserção, leitura, query e exclusão testadas em laboratório.
+- [x] Role Lambda limitada a tabela/índice necessários.
+- [x] Ownership sempre derivado da claim validada `sub`.
+- [x] Isolamento testado com dois usuários.
+- [x] Serialização de `Decimal` coberta por teste.
+- [x] Postman usa placeholders e token protegido.
 
 ## 25. Referências oficiais
 

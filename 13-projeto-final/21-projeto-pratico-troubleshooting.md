@@ -1,6 +1,6 @@
 # Capítulo 21 — Projeto prático completo e troubleshooting
 
-## 1. Título
+## 1. Sobre
 
 **Projeto prático completo e troubleshooting: API REST serverless de registros com Amazon Cognito, API Gateway REST, AWS Lambda, DynamoDB e Postman.** Este capítulo monta uma API `records` com autenticação de usuário, isolamento dos dados por proprietário e operações CRUD mínimas.
 

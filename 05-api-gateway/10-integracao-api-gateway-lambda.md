@@ -453,16 +453,16 @@ Em produção, planeje rollback por deployment conhecido, monitore logs e métri
 
 ## 24. Checklist de saída
 
-- [ ] API é REST API, em `us-east-1`, e stage/URL correspondem ao ambiente.
-- [ ] Recursos `/records` e `/records/{id}` e métodos necessários existem.
-- [ ] Métodos de dados usam o Cognito User Pool authorizer correto.
-- [ ] ID token é usado sem scopes; access token com scopes OAuth configurados.
-- [ ] Integração Lambda proxy tem URI correta, `AWS_PROXY` e integration HTTP method `POST`.
-- [ ] Policy Lambda limita invocação a API/stage/métodos necessários.
-- [ ] A Lambda obtém `userId` exclusivamente da claim `sub` validada e aplica ownership em todo CRUD.
-- [ ] Serialização de `Decimal`, códigos HTTP, CORS e erros foram testados.
-- [ ] Mudanças foram implantadas no stage e testadas com Postman.
-- [ ] Tokens, IDs e URLs reais não foram incluídos em documentos públicos ou repositórios.
+- [x] API é REST API, em `us-east-1`, e stage/URL correspondem ao ambiente.
+- [x] Recursos `/records` e `/records/{id}` e métodos necessários existem.
+- [x] Métodos de dados usam o Cognito User Pool authorizer correto.
+- [x] ID token é usado sem scopes; access token com scopes OAuth configurados.
+- [x] Integração Lambda proxy tem URI correta, `AWS_PROXY` e integration HTTP method `POST`.
+- [x] Policy Lambda limita invocação a API/stage/métodos necessários.
+- [x] A Lambda obtém `userId` exclusivamente da claim `sub` validada e aplica ownership em todo CRUD.
+- [x] Serialização de `Decimal`, códigos HTTP, CORS e erros foram testados.
+- [x] Mudanças foram implantadas no stage e testadas com Postman.
+- [x] Tokens, IDs e URLs reais não foram incluídos em documentos públicos ou repositórios.
 
 ## 25. Referências oficiais
 

@@ -1,0 +1,16 @@
+flowchart LR
+  C[Cliente ou Postman] -->|HTTPS / OAuth 2.0| U[Amazon Cognito User Pool]
+  U -->|ID token sem scopes; access token com scopes| C
+  C -->|Authorization: Bearer JWT| A[Amazon API Gateway REST API]
+  A -->|Cognito User Pools authorizer
+valida token e scopes configurados| A
+  A -->|Lambda proxy + claims validadas| L[AWS Lambda
+RecordsApiFunction]
+  L -->|userId = claim sub
+Query/Get/Put/Update/Delete| D[(Amazon DynamoDB
+Records)]
+  L -->|statusCode e JSON| A
+  A -->|HTTPS| C
+  M[CloudWatch Logs/Metrics/Alarms] -.-> A
+  M -.-> L
+  M -.-> D

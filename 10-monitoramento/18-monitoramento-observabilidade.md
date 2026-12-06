@@ -432,19 +432,19 @@ Após mitigação, registre causa, impacto, duração, correção e eventual aç
 
 ## 18.24 Checklist
 
-- [ ] Logging JSON e nível apropriado configurados na Lambda.
-- [ ] Execution role grava apenas nos grupos necessários.
-- [ ] Retenção e acesso aos logs definidos por ambiente.
-- [ ] API Gateway REST access logs incluem request ID e omitem dados sensíveis.
-- [ ] Role de CloudWatch Logs do API Gateway configurada na região.
-- [ ] Métricas API/Lambda/DynamoDB e dimensões confirmadas.
-- [ ] Alarmes de erro, throttling e latência ligados a destino SNS testado.
-- [ ] X-Ray habilitado conforme necessidade, com permissions e amostragem compreendidas.
-- [ ] Aplicação não registra tokens, corpo completo ou claims completas.
-- [ ] `userId` de negócio vem apenas de claim `sub` validada; ownership é verificada na Lambda.
-- [ ] Postman valida cenários sem transformar console local em monitoramento de produção.
-- [ ] Testes incluem isolamento entre usuários e conversão Decimal.
-- [ ] Python 3.12 e demais runtimes foram conferidos na lista atualmente suportada.
+- [x] Logging JSON e nível apropriado configurados na Lambda.
+- [x] Execution role grava apenas nos grupos necessários.
+- [x] Retenção e acesso aos logs definidos por ambiente.
+- [x] API Gateway REST access logs incluem request ID e omitem dados sensíveis.
+- [x] Role de CloudWatch Logs do API Gateway configurada na região.
+- [x] Métricas API/Lambda/DynamoDB e dimensões confirmadas.
+- [x] Alarmes de erro, throttling e latência ligados a destino SNS testado.
+- [x] X-Ray habilitado conforme necessidade, com permissions e amostragem compreendidas.
+- [x] Aplicação não registra tokens, corpo completo ou claims completas.
+- [x] `userId` de negócio vem apenas de claim `sub` validada; ownership é verificada na Lambda.
+- [x] Postman valida cenários sem transformar console local em monitoramento de produção.
+- [x] Testes incluem isolamento entre usuários e conversão Decimal.
+- [x] Python 3.12 e demais runtimes foram conferidos na lista atualmente suportada.
 
 ## 18.25 Referências oficiais
 

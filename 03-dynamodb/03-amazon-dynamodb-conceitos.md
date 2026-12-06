@@ -321,20 +321,20 @@ Antes de mudança de chave ou índice, planeje compatibilidade entre versões da
 
 ## 24. Checklist
 
-- [ ] Tabela `Records` usa `userId` String como HASH e `itemId` String como RANGE.
-- [ ] Consultas correspondem a padrões de acesso documentados e não dependem de Scan rotineiro.
-- [ ] GSI `status-index` existe somente se requisito real o justificar; projeção e ownership foram revisados.
-- [ ] Modo sob demanda/provisionado escolhido com justificativa e monitoramento.
-- [ ] Consistência eventual/forte definida por operação; limitação de GSI considerada.
-- [ ] Transação usada apenas para invariantes multi-item necessários.
-- [ ] TTL configurado como epoch Unix Number e consumidor tolera atraso de exclusão.
-- [ ] Backup e restauração testados; retenção e RPO/RTO definidos.
-- [ ] Criptografia em repouso e controle de acesso documentados.
-- [ ] Lambda extrai `sub` exclusivamente das claims Cognito validadas e faz autorização de ownership.
-- [ ] Role IAM é least privilege e inclui índice apenas quando necessário.
-- [ ] Respostas JSON tratam `Decimal` explicitamente.
-- [ ] Postman separa ambientes e não compartilha token real.
-- [ ] Região e conta foram confirmadas antes de qualquer operação destrutiva.
+- [x] Tabela `Records` usa `userId` String como HASH e `itemId` String como RANGE.
+- [x] Consultas correspondem a padrões de acesso documentados e não dependem de Scan rotineiro.
+- [x] GSI `status-index` existe somente se requisito real o justificar; projeção e ownership foram revisados.
+- [x] Modo sob demanda/provisionado escolhido com justificativa e monitoramento.
+- [x] Consistência eventual/forte definida por operação; limitação de GSI considerada.
+- [x] Transação usada apenas para invariantes multi-item necessários.
+- [x] TTL configurado como epoch Unix Number e consumidor tolera atraso de exclusão.
+- [x] Backup e restauração testados; retenção e RPO/RTO definidos.
+- [x] Criptografia em repouso e controle de acesso documentados.
+- [x] Lambda extrai `sub` exclusivamente das claims Cognito validadas e faz autorização de ownership.
+- [x] Role IAM é least privilege e inclui índice apenas quando necessário.
+- [x] Respostas JSON tratam `Decimal` explicitamente.
+- [x] Postman separa ambientes e não compartilha token real.
+- [x] Região e conta foram confirmadas antes de qualquer operação destrutiva.
 
 ## 25. Referências oficiais
 

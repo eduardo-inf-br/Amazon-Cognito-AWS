@@ -546,17 +546,17 @@ Para incidente, priorize contenção e integridade: interrompa promoção, avali
 
 ## 19.24 Checklist de liberação
 
-- [ ] Conta, região e ambiente confirmados; stacks e tabela isoladas.
-- [ ] Runtime `python3.12` confirmado como atualmente suportado para a implantação pretendida.
-- [ ] `sam validate --lint`, build, testes unitários, integração e segurança aprovados.
-- [ ] Cognito User Pool correto; tipo de token e scopes coerentes com authorizer REST.
-- [ ] `userId` derivado somente de claim `sub`; testes de ownership entre usuários aprovados.
-- [ ] Permissões IAM revisadas; política Lambda limitada à tabela/índices necessários.
-- [ ] Change set e commit/artefato revisados; aprovação de produção registrada.
-- [ ] Alias `live`, versão, URI de integração e stage verificados.
-- [ ] Outputs e endpoint corretos; Postman/Newman smoke tests aprovados sem segredo em logs.
-- [ ] Monitoramento, rollback de código/configuração e recuperação de dados compreendidos.
-- [ ] Nenhuma credencial/token real no repositório, template, coleção compartilhada ou documentação.
+- [x] Conta, região e ambiente confirmados; stacks e tabela isoladas.
+- [x] Runtime `python3.12` confirmado como atualmente suportado para a implantação pretendida.
+- [x] `sam validate --lint`, build, testes unitários, integração e segurança aprovados.
+- [x] Cognito User Pool correto; tipo de token e scopes coerentes com authorizer REST.
+- [x] `userId` derivado somente de claim `sub`; testes de ownership entre usuários aprovados.
+- [x] Permissões IAM revisadas; política Lambda limitada à tabela/índices necessários.
+- [x] Change set e commit/artefato revisados; aprovação de produção registrada.
+- [x] Alias `live`, versão, URI de integração e stage verificados.
+- [x] Outputs e endpoint corretos; Postman/Newman smoke tests aprovados sem segredo em logs.
+- [x] Monitoramento, rollback de código/configuração e recuperação de dados compreendidos.
+- [x] Nenhuma credencial/token real no repositório, template, coleção compartilhada ou documentação.
 
 ## 19.25 Referências oficiais
 

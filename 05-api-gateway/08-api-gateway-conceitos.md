@@ -300,19 +300,19 @@ Gerencie deployments imutáveis e stages explicitamente; registre descrição/ve
 
 ## 24. Checklist
 
-- [ ] Produto criado é **REST API**, e escolha Regional/privada/pública foi intencional.
-- [ ] Recursos `/records` e `/records/{id}` e métodos correspondem ao contrato.
-- [ ] Lambda proxy aponta para `RecordsApiFunction` e a função permite invocação somente conforme necessário.
-- [ ] Cognito authorizer é `COGNITO_USER_POOLS` com User Pool correto e associado a todos os métodos privados.
-- [ ] ID token é usado sem scopes; access token/scopes são usados somente quando configurados conscientemente.
-- [ ] Lambda deriva `userId` de `event.requestContext.authorizer.claims.sub` e impõe ownership.
-- [ ] `userId` do cliente nunca determina acesso; dados DynamoDB usam `Records` e chaves definidas.
-- [ ] Serialização trata `Decimal` e política de precisão é explícita.
-- [ ] CORS cobre `OPTIONS` e respostas proxy, com origem restrita em produção.
-- [ ] Models/validators, rate/burst, quotas, logging, métricas e retenção foram revisados.
-- [ ] Deployment foi publicado no stage correto e URL foi validada com Postman.
-- [ ] Testes incluem ausência/invalidade de token e isolamento entre dois usuários.
-- [ ] Runtime Python 3.12 foi confirmado como atualmente suportado antes do deploy, se utilizado.
+- [x] Produto criado é **REST API**, e escolha Regional/privada/pública foi intencional.
+- [x] Recursos `/records` e `/records/{id}` e métodos correspondem ao contrato.
+- [x] Lambda proxy aponta para `RecordsApiFunction` e a função permite invocação somente conforme necessário.
+- [x] Cognito authorizer é `COGNITO_USER_POOLS` com User Pool correto e associado a todos os métodos privados.
+- [x] ID token é usado sem scopes; access token/scopes são usados somente quando configurados conscientemente.
+- [x] Lambda deriva `userId` de `event.requestContext.authorizer.claims.sub` e impõe ownership.
+- [x] `userId` do cliente nunca determina acesso; dados DynamoDB usam `Records` e chaves definidas.
+- [x] Serialização trata `Decimal` e política de precisão é explícita.
+- [x] CORS cobre `OPTIONS` e respostas proxy, com origem restrita em produção.
+- [x] Models/validators, rate/burst, quotas, logging, métricas e retenção foram revisados.
+- [x] Deployment foi publicado no stage correto e URL foi validada com Postman.
+- [x] Testes incluem ausência/invalidade de token e isolamento entre dois usuários.
+- [x] Runtime Python 3.12 foi confirmado como atualmente suportado antes do deploy, se utilizado.
 
 ## 25. Referências oficiais
 

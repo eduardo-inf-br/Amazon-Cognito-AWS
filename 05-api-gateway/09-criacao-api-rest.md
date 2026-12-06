@@ -494,20 +494,20 @@ Em produção, estabeleça processo de promoção entre stages, alertas de `4XX`
 
 ## 24. Checklist
 
-- [ ] User Pool, tabela `Records` e Lambda estão na região configurada.
-- [ ] `Records` tem `userId` string (partition key) e `itemId` string (sort key).
-- [ ] A role Lambda tem somente as ações DynamoDB necessárias.
-- [ ] REST API tem `/records` e `/records/{id}`.
-- [ ] `GET`, `POST`, `PUT`, `DELETE` estão ligados aos recursos adequados.
-- [ ] Métodos de negócio usam autorizador Cognito User Pools tradicional.
-- [ ] Scopes estão vazios para fluxo com ID token, ou access token/scopes estão deliberadamente configurados.
-- [ ] Integrações são `AWS_PROXY` e `lambda add-permission` restringe invocação.
-- [ ] `userId` é extraído somente de `claims.sub`; nenhuma entrada do cliente o substitui.
-- [ ] CORS está configurado em `OPTIONS` e nas respostas proxy; origem restrita em produção.
-- [ ] O serializador converte `Decimal` corretamente.
-- [ ] API foi implantada em stage e testada no Postman com resultados esperados.
-- [ ] Teste de ownership com dois usuários retorna `404` para registro alheio.
-- [ ] Runtime Python foi conferido na lista atual de runtimes suportados.
+- [x] User Pool, tabela `Records` e Lambda estão na região configurada.
+- [x] `Records` tem `userId` string (partition key) e `itemId` string (sort key).
+- [x] A role Lambda tem somente as ações DynamoDB necessárias.
+- [x] REST API tem `/records` e `/records/{id}`.
+- [x] `GET`, `POST`, `PUT`, `DELETE` estão ligados aos recursos adequados.
+- [x] Métodos de negócio usam autorizador Cognito User Pools tradicional.
+- [x] Scopes estão vazios para fluxo com ID token, ou access token/scopes estão deliberadamente configurados.
+- [x] Integrações são `AWS_PROXY` e `lambda add-permission` restringe invocação.
+- [x] `userId` é extraído somente de `claims.sub`; nenhuma entrada do cliente o substitui.
+- [x] CORS está configurado em `OPTIONS` e nas respostas proxy; origem restrita em produção.
+- [x] O serializador converte `Decimal` corretamente.
+- [x] API foi implantada em stage e testada no Postman com resultados esperados.
+- [x] Teste de ownership com dois usuários retorna `404` para registro alheio.
+- [x] Runtime Python foi conferido na lista atual de runtimes suportados.
 
 ## 25. Referências oficiais
 

@@ -297,19 +297,19 @@ Em produção, estabeleça processo de resposta a incidentes e revogação de se
 
 ## 24. Checklist
 
-- [ ] Conta autorizada e ambiente (laboratório, desenvolvimento ou produção) identificados.
-- [ ] Região de implantação registrada; exemplos usam `us-east-1`.
-- [ ] Usuário raiz protegido com MFA, sem access keys raiz e fora das tarefas diárias.
-- [ ] Acesso humano usa IAM Identity Center/credenciais temporárias ou alternativa corporativa aprovada.
-- [ ] AWS CLI v2 instalada e versão confirmada.
-- [ ] Perfil nomeado `records-dev` autenticado e `get-caller-identity` validado.
-- [ ] Comandos críticos usam perfil e região explícitos.
-- [ ] Nenhuma credencial ou token real foi incluído em arquivo, Postman compartilhado ou repositório.
-- [ ] Contrato registrado: `Records`, `userId` String PK, `itemId` String SK; `status-index` apenas se necessário.
-- [ ] Cognito User Pool, API Gateway REST e Lambda não foram confundidos com alternativas HTTP API.
-- [ ] Planejado que ownership vem do claim `sub` validado na Lambda, nunca de `userId` do request.
-- [ ] Role Lambda separada e de privilégio mínimo; Decimal DynamoDB será convertido ao serializar JSON.
-- [ ] Orçamento/custos, logs, tags e limpeza do laboratório foram considerados.
+- [x] Conta autorizada e ambiente (laboratório, desenvolvimento ou produção) identificados.
+- [x] Região de implantação registrada; exemplos usam `us-east-1`.
+- [x] Usuário raiz protegido com MFA, sem access keys raiz e fora das tarefas diárias.
+- [x] Acesso humano usa IAM Identity Center/credenciais temporárias ou alternativa corporativa aprovada.
+- [x] AWS CLI v2 instalada e versão confirmada.
+- [x] Perfil nomeado `records-dev` autenticado e `get-caller-identity` validado.
+- [x] Comandos críticos usam perfil e região explícitos.
+- [x] Nenhuma credencial ou token real foi incluído em arquivo, Postman compartilhado ou repositório.
+- [x] Contrato registrado: `Records`, `userId` String PK, `itemId` String SK; `status-index` apenas se necessário.
+- [x] Cognito User Pool, API Gateway REST e Lambda não foram confundidos com alternativas HTTP API.
+- [x] Planejado que ownership vem do claim `sub` validado na Lambda, nunca de `userId` do request.
+- [x] Role Lambda separada e de privilégio mínimo; Decimal DynamoDB será convertido ao serializar JSON.
+- [x] Orçamento/custos, logs, tags e limpeza do laboratório foram considerados.
 
 ## 25. Referências oficiais
 

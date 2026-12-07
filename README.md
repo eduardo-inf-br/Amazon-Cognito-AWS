@@ -1,6 +1,6 @@
 # API REST Serverless na AWS com Amazon Cognito
 
-Manual técnico em português brasileiro para projetar, implementar, testar, proteger e operar uma API CRUD de registros usando Amazon Cognito, Amazon API Gateway **REST API**, AWS Lambda Python, Amazon DynamoDB e Postman. Os exemplos são material de laboratório e requerem revisão antes de produção.
+Manual técnico em português brasileiro para projetar, implementar, testar, proteger e operar uma API CRUD de registros usando Amazon Cognito, Amazon API Gateway **REST API**, AWS Lambda Python, Amazon DynamoDB e Postman. Os exemplos são materiais de laboratório e requerem revisão antes de produção.
 
 ## Arquitetura e contrato
 
